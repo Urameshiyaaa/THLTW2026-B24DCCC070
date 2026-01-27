@@ -34,12 +34,14 @@ const QlSp = () => {
             width: 50,
             dataIndex: 'id',
             key: 'id',
+            align: 'center',
         },
         {
             title: 'Tên Sản Phẩm',
             width: 300,
             dataIndex: 'name',
             key: 'name',
+            align:'center',
             render: (value: string, record: any) => <div key={record.id}>{value}</div>,
         },
         {
@@ -47,12 +49,14 @@ const QlSp = () => {
             width: 100,
             dataIndex: 'price',
             key: 'price',
+            align: 'center',
         },
         {
             title: 'Số Lượng',
             width: 100,
             dataIndex: 'quantity',
             key: 'quantity',
+            align: 'center',
         },
         {
             title: 'Thao tác',
@@ -163,11 +167,13 @@ const QlSp = () => {
                         name="price"
                         rules={[
                             { required: true, message: 'Vui lòng nhập giá!' },
-                            { type: 'number', min: 1, message: 'Giá phải lớn hơn 0!' }
+                            { type: 'integer', min: 1, message: 'Giá phải phải là số nguyên dương!' },
+                       
                         ]}
                     >
                         <InputNumber 
                             style={{ width: '100%' }} 
+                            precision={0}
                             placeholder="Nhập giá (VNĐ)" 
                             formatter={value => `${value}`.replace(/\B(?=(\d{3})+(?!\d))/g, ',')}
                             parser={value => value.replace(/\$\s?|(,*)/g, '')}
@@ -179,10 +185,10 @@ const QlSp = () => {
                         name="quantity"
                         rules={[
                             { required: true, message: 'Vui lòng nhập số lượng!' },
-                            { type: 'number', min: 1, message: 'Số lượng phải lớn hơn 0!' }
+                            { type: 'integer', min: 1, message: 'Số lượng phải là số nguyên dương!' }
                         ]}
                     >
-                        <InputNumber style={{ width: '100%' }} placeholder="Nhập số lượng" />
+                        <InputNumber style={{ width: '100%' }} placeholder="Nhập số lượng" precision={0}/>
                     </Form.Item>
                 </Form>
             </Modal>
