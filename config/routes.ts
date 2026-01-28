@@ -43,6 +43,20 @@
 		component: './TodoList',
 	},
 
+	{
+		path: '/quan-ly-san-pham',
+		name: 'QuanLySanPham',
+		icon: 'AppstoreAddOutlined',
+		component: './QuanLySanPham',
+	},
+	{
+		path: '/quan-ly-don-hang',
+		name: 'Quản lý đơn hàng',
+		icon: 'AppstoreAddOutlined',
+		component: './QuanLyDonHang',
+	},
+
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
