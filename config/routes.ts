@@ -45,7 +45,7 @@
 
 	{
 		path: '/quan-ly-san-pham',
-		name: 'QuanLySanPham',
+		name: 'Quản lý sản phẩm',
 		icon: 'AppstoreAddOutlined',
 		component: './QuanLySanPham',
 	},
@@ -55,6 +55,19 @@
 		icon: 'AppstoreAddOutlined',
 		component: './QuanLyDonHang',
 	},
+	{
+		path: '/random-number-game',
+		name: 'Trò chơi đoán số',
+		icon: 'ControlOutlined',
+		component: './Game',
+	},
+	{
+		path: '/quan-ly-hoc-tap',
+		name: 'Quản lý học tập',
+		icon: 'BookOutlined',
+		component: './QuanLyHocTap',
+	},
+
 
 
 	// DANH MUC HE THONG

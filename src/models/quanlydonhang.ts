@@ -78,7 +78,7 @@ export default () => {
         }
       });
       setDanhSachSanPham(dsSpUpdate);
-      debugger
+  
     }
     
     if (trangThaiMoi === 'Đã hủy' && trangThaiCu === 'Hoàn thành') {
@@ -89,7 +89,6 @@ export default () => {
         }
       });
       setDanhSachSanPham(dsSpUpdate);
-      debugger
     }
   };
 

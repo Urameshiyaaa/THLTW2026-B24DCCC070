@@ -27,23 +27,24 @@ const QuanLyPage = () => {
   const dsHienThiSP = useMemo(() => {
     return danhSachSanPham.filter((sp: SanPhamMau.Record) => {
       let stt = sp.quantity === 0 ? 'Hết hàng' : (sp.quantity <= 10 ? 'Sắp hết' : 'Còn hàng');
+      debugger
       return (
         (!filterSP.name.trim() || sp.name?.toLowerCase().includes(filterSP.name.toLowerCase())) &&
         (!filterSP.cat || sp.category === filterSP.cat) &&
         (!filterSP.status || stt === filterSP.status)
       );
-      debugger
     });
   }, [danhSachSanPham, filterSP]);
 
 
   const dsHienThiDH = useMemo(() => {
     return danhSachDonHang.filter((dh: DonHangMau.Record) => {
+      debugger
       return (
         (!filterDH.key || dh.customerName.includes(filterDH.key) || dh.id.includes(filterDH.key)) &&
         (!filterDH.status || dh.status === filterDH.status)
       );
-      debugger
+      
     });
   }, [danhSachDonHang, filterDH]);
 
@@ -57,7 +58,6 @@ const QuanLyPage = () => {
     suaSanPham({ ...spDangSua, ...values });
     setModalSua(false);
     message.success('Đã cập nhật sản phẩm');
-    debugger
   };
 
 
@@ -71,10 +71,12 @@ const QuanLyPage = () => {
         quantity: Number(sl),
         price: Number(sp.price)
       };
-      debugger
+      
+   
     });
 
     const tong = chiTiet.reduce((sum: number, item: {price: number; quantity: number}) => sum + (item.price * item.quantity), 0);
+    debugger
 
     taoDonHang({
       id: `DH${Date.now()}`,
