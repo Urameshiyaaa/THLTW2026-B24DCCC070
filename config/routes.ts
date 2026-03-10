@@ -44,29 +44,71 @@
 	},
 
 	{
-		path: '/quan-ly-san-pham',
-		name: 'Quản lý sản phẩm',
+		path: '/dat-hang',
+		name: 'Đặt hàng',
 		icon: 'AppstoreAddOutlined',
-		component: './QuanLySanPham',
+		routes: [
+			{
+				path: 'quan-ly-san-pham',
+				name: 'Quản lý sản phẩm',
+				component: './QuanLySanPham',
+			},
+			{
+				path: 'quan-ly-don-hang',
+				name: 'Quản lý đơn hàng',
+				component: './QuanLyDonHang',
+			},
+		],
 	},
-	{
-		path: '/quan-ly-don-hang',
-		name: 'Quản lý đơn hàng',
-		icon: 'AppstoreAddOutlined',
-		component: './QuanLyDonHang',
-	},
-	{
-		path: '/random-number-game',
-		name: 'Trò chơi đoán số',
-		icon: 'ControlOutlined',
-		component: './Game',
-	},
+	
+	
 	{
 		path: '/quan-ly-hoc-tap',
-		name: 'Quản lý học tập',
+		name: 'Học tập',
 		icon: 'BookOutlined',
-		component: './QuanLyHocTap',
+		routes: [
+			{
+				path: 'quan-ly-hoc-tap',
+				name: 'Quản lý học tập',
+				component: './QuanLyHocTap',
+			},
+			{
+				path: 'quan-ly-ngan-hang-cau-hoi-tu-luan',
+				name: 'Quản lý NH câu hỏi TL',
+				routes: [
+					{
+						path: 'quan-ly-cau-hoi',
+						name: 'Quản lý học tập',
+						component: './QuanLyCauHoi',
+					},
+					{
+						path: 'quan-ly-de-thi',
+						name: 'Quản lý đề thi',
+						component: './QuanLyDeThi',
+					},		
+				]
+			},		
+		]
 	},
+	{
+		path: '/game',
+		name: 'Game',
+		icon: 'ControlOutlined',
+		routes: [
+			{
+				path: 'random-number-game',
+				name: 'Trò chơi đoán số',
+				component: './Game',
+			},
+			{
+				path: 'tro-choi-oan-tu-ti',
+				name: 'Trò chơi oẳn tù tì',
+				component: './OanTuTiGame',
+			},		
+		]
+	},
+	
+	
 
 
 
