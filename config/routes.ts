@@ -43,6 +43,102 @@
 		component: './TodoList',
 	},
 
+	{
+		path: '/dat-hang',
+		name: 'Đặt hàng',
+		icon: 'AppstoreAddOutlined',
+		routes: [
+			{
+				path: 'quan-ly-san-pham',
+				name: 'Quản lý sản phẩm',
+				component: './QuanLySanPham',
+			},
+			{
+				path: 'quan-ly-don-hang',
+				name: 'Quản lý đơn hàng',
+				component: './QuanLyDonHang',
+			},
+		],
+	},
+	
+	
+	{
+		path: '/quan-ly-hoc-tap',
+		name: 'Học tập',
+		icon: 'BookOutlined',
+		routes: [
+			{
+				path: 'quan-ly-hoc-tap',
+				name: 'Quản lý học tập',
+				component: './QuanLyHocTap',
+			},
+			{
+				path: 'quan-ly-ngan-hang-cau-hoi-tu-luan',
+				name: 'Quản lý NH câu hỏi TL',
+				routes: [
+					{
+						path: 'quan-ly-cau-hoi',
+						name: 'Quản lý học tập',
+						component: './QuanLyCauHoi',
+					},
+					{
+						path: 'quan-ly-de-thi',
+						name: 'Quản lý đề thi',
+						component: './QuanLyDeThi',
+					},		
+				]
+			},		
+		]
+	},
+	{
+		path: '/game',
+		name: 'Game',
+		icon: 'ControlOutlined',
+		routes: [
+			{
+				path: 'random-number-game',
+				name: 'Trò chơi đoán số',
+				component: './Game',
+			},
+			{
+				path: 'tro-choi-oan-tu-ti',
+				name: 'Trò chơi oẳn tù tì',
+				component: './OanTuTiGame',
+			},		
+		]
+	},
+	{
+		path: '/booking-service',
+		name: 'Dịch vụ đặt lịch',
+		icon: 'ScheduleOutlined',
+		routes: [
+			{
+				path: 'quan-ly-lich-hen',
+				name: 'Quản lý lịch hẹn',
+				component: './BookingService/QuanLyLichHen',
+			},
+			{
+				path: 'nhan-vien',
+				name: 'Nhân viên & Dịch vụ',
+				component: './BookingService/NhanVien',
+			},	
+			{
+				path: 'feedback',
+				name: 'Đánh giá & Phản hồi',
+				component: './BookingService/Feedback',
+			},	
+			{
+				path: 'report',
+				name: 'Thống kê',
+				component: './BookingService/Report',
+			},				
+		]
+	},
+	
+	
+
+
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
