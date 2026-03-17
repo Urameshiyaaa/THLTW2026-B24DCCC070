@@ -107,6 +107,33 @@
 			},		
 		]
 	},
+	{
+		path: '/booking-service',
+		name: 'Dịch vụ đặt lịch',
+		icon: 'ScheduleOutlined',
+		routes: [
+			{
+				path: 'quan-ly-lich-hen',
+				name: 'Quản lý lịch hẹn',
+				component: './BookingService/QuanLyLichHen',
+			},
+			{
+				path: 'nhan-vien',
+				name: 'Nhân viên & Dịch vụ',
+				component: './BookingService/NhanVien',
+			},	
+			{
+				path: 'feedback',
+				name: 'Đánh giá & Phản hồi',
+				component: './BookingService/Feedback',
+			},	
+			{
+				path: 'report',
+				name: 'Thống kê',
+				component: './BookingService/Report',
+			},				
+		]
+	},
 	
 	
 
