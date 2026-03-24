@@ -134,6 +134,12 @@
 			},				
 		]
 	},
+	{
+		path: '/quan-ly-van-bang',
+		name: 'Quản lý sổ văn bằng',
+		icon: 'ReadOutlined',
+		component: './QuanLySoVanBang',
+	},
 	
 	
 
