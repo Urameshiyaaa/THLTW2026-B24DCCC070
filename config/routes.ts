@@ -140,6 +140,12 @@
 		icon: 'ReadOutlined',
 		component: './QuanLySoVanBang',
 	},
+	{
+		path: '/quan-ly-clb',
+		name: 'Quản lý câu lạc bộ',
+		icon: 'TeamOutlined',
+		component: './QuanLyCLB',
+	},
 	
 	
 
