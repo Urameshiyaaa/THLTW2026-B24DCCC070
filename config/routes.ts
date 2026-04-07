@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -146,7 +146,34 @@
 		icon: 'TeamOutlined',
 		component: './QuanLyCLB',
 	},
-	
+	{
+		path: '/ke-hoach-du-lich',
+		name: 'Kế hoạch du lịch',
+		icon: 'RocketOutlined',
+		component: './KeHoachDuLich/layout',
+		routes: [
+			{
+				path: 'trang-chu',
+				name: 'Khám phá điểm đến',
+				component: './KeHoachDuLich',
+			},
+			{
+				path: 'lich-trinh',
+				name: 'Lịch trình',
+				component: './KeHoachDuLich/LichTrinh',
+			},
+			{
+				path: 'ngan-sach',
+				name: 'Ngân sách',
+				component: './KeHoachDuLich/NganSach',
+			},
+			{
+				path: 'admin',
+				name: 'Admin',
+				component: './KeHoachDuLich/Admin',
+			},
+		],
+	},
 	
 
 
