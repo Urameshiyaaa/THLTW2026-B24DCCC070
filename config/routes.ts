@@ -174,6 +174,12 @@ export default [
 			},
 		],
 	},
+	{
+		path: '/quan-ly-khoa-hoc',
+		name: 'Quản lý khóa học online',
+		icon: 'ContainerOutlined',
+		component: './QuanLyKhoaHoc',
+	},
 	
 
 
