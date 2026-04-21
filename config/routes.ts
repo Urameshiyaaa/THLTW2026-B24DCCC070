@@ -180,7 +180,39 @@ export default [
 		icon: 'ContainerOutlined',
 		component: './QuanLyKhoaHoc',
 	},
-	
+	{
+		path: '/blog',
+		name: 'Blog cá nhân',
+		icon: 'EditOutlined',
+		routes: [
+			{
+				path: 'trang-chu',
+				name: 'Trang chủ',
+				component: './BlogCaNhan/TrangChu',
+			},
+			{
+				path: 'chi-tiet-bai-viet/:slug',
+				name: 'Chi tiết bài viết',
+				component: './BlogCaNhan/ChiTietBaiViet',
+				hideInMenu: true,
+			},
+			{
+				path: 'gioi-thieu',
+				name: 'Giới thiệu',
+				component: './BlogCaNhan/GioiThieu',
+			},
+			{
+				path: 'quan-ly-bai-viet',
+				name: 'Quản lý bài viết',
+				component: './BlogCaNhan/QuanLyBaiViet',
+			},
+			{
+				path: 'quan-ly-the',
+				name: 'Quản lý thẻ',
+				component: './BlogCaNhan/QuanLyThe',
+			},
+		]
+	},
 
 
 
