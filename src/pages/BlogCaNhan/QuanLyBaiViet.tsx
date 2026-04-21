@@ -100,15 +100,6 @@ const QuanLyBaiViet = () => {
 
   const listCot = [
     {
-      title: 'Ảnh',
-      dataIndex: 'anhDaiDien',
-      key: 'anhDaiDien',
-      width: 80,
-      render: (imgUrl: string) => (
-        <img src={imgUrl} alt="Thumbnail" style={{ width: '40px', height: '40px', objectFit: 'cover', borderRadius: '4px' }} />
-      ),
-    },
-    {
       title: 'Tiêu đề',
       dataIndex: 'tieuDe',
       key: 'tieuDe',
@@ -140,7 +131,7 @@ const QuanLyBaiViet = () => {
       title: 'Lượt xem',
       dataIndex: 'luotXem',
       key: 'luotXem',
-      align: 'right',
+      align: 'center',
       width: 100,
     },
     {
@@ -213,7 +204,7 @@ const QuanLyBaiViet = () => {
 
       <Table
         dataSource={filteredPosts}
-        listCot={listCot}
+        columns={listCot}
         rowKey="id"
         pagination={{ pageSize: 10 }}
         bordered

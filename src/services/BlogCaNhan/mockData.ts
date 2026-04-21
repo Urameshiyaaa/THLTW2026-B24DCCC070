@@ -52,12 +52,12 @@ const Articles: BaiViet[] = [
 
 const Profile: TacGia = {
   ten: 'Otaku Romcom',
-  anhDaiDien: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=2069&auto=format&fit=crop',
+  anhDaiDien: 'https://i.ytimg.com/vi/0xes_TAF5Lo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDGq1VwSwkJ6ejLy3UKwOpwzkTlpg',
   tieuSu: 'Đam mê Anime từ nhỏ, thích review phim và bàn luận về giả thuyết trong các bộ Shounen. Mong muốn xây dựng một cộng đồng yêu thích văn hóa Nhật Bản.',
   kyNang: ['Review Anime', 'Dịch thuật', 'Viết lách', 'Sưu tầm Figure'],
   mangXaHoi: {
-    facebook: 'https://facebook.com/otaku-blog',
-    github: 'https://github.com/wibu-dev',
+    facebook: 'https://facebook.com',
+    github: 'https://github.com',
   }
 };
 
