@@ -85,6 +85,7 @@
     "react-image-file-resizer": "^0.4.8",
     "react-infinite-scroll-component": "^6.1.0",
     "react-is": "^19.2.4",
+    "react-markdown": "^8.0.7",
     "react-number-format": "^5.4.4",
     "react-oidc-context": "^2.3.0",
     "react-onesignal": "^2.0.4",

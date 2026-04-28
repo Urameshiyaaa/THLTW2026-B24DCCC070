@@ -213,6 +213,38 @@ export default [
 			},
 		]
 	},
+	{
+		path: '/quan-ly-suc-khoe',
+		name: 'Quản lý sức khỏe',
+		icon: 'HeartOutlined',
+		routes: [
+			{
+				path: 'trang-chu',
+				name: 'Trang chủ',
+				component: './QuanLySucKhoe/TrangChu',
+			},
+			{
+				path: 'nhat-ky-tap-luyen',
+				name: 'Nhật ký tập luyện',
+				component: './QuanLySucKhoe/NhatKyTapLuyen',
+			},
+			{
+				path: 'chi-so-suc-khoe',
+				name: 'Chỉ số sức khỏe',
+				component: './QuanLySucKhoe/NhatKySucKhoe',
+			},
+			{
+				path: 'muc-tieu',
+				name: 'Mục tiêu sức khỏe',
+				component: './QuanLySucKhoe/QuanLyMucTieu',
+			},
+			{
+				path: 'thu-vien-bai-tap',
+				name: 'Thư viện bài tập',
+				component: './QuanLySucKhoe/ThuVienBaiTap',
+			},
+		]
+	},
 
 
 
