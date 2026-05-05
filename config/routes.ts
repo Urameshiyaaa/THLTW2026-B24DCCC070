@@ -245,8 +245,28 @@ export default [
 			},
 		]
 	},
-
-
+	{
+		path: '/quan-ly-cong-viec',
+		name: 'Quản lý công việc',
+		icon: 'ProjectOutlined',
+		routes: [
+			{
+				path: 'dashboard',
+				name: 'Dashboard',
+				component: './QuanLyCongViec/Dashboard',
+			},
+			{
+				path: 'kanban',
+				name: 'Kanban Board',
+				component: './QuanLyCongViec/KanbanBoard',
+			},
+			{
+				path: 'danh-sach',
+				name: 'Danh sách công việc',
+				component: './QuanLyCongViec/DanhSachCongViec',
+			},
+		]
+	},
 
 	// DANH MUC HE THONG
 	// {

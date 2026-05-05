@@ -132,7 +132,7 @@ const NhatKySucKhoe = () => {
             okText="Có"
             cancelText="Không"
           >
-            <Button danger icon={<DeleteOutlined />} />
+            <Button type='primary' danger icon={<DeleteOutlined />} />
           </Popconfirm>
         </Space>
       ),
